@@ -1,0 +1,21 @@
+package class1;
+
+public class seventh {
+     public static void main(String args[]){
+        int a=8;
+        int b=8;
+       int res= func(a,b);
+       System.out.println(res);
+
+    }
+    public static int func(int a,int b){
+        if(a>0 && b>0 && a+b>0){
+            return a+func(a-2,b-2)+b;
+        }
+        
+            return a^b;
+        
+    }
+
+    
+}

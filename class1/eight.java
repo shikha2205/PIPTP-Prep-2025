@@ -1,0 +1,20 @@
+package class1;
+
+public class eight {
+    public static void main(String[] args) {
+        int w=40;
+        int x=4;
+        func(w,x);
+        
+    }
+    public static void func(int w,int x){
+        int y=0;
+        if(x%w==0||w%x==0){
+            y=y+1;
+        }else{
+            y=y+10;
+        }
+        System.out.println(y);
+
+    } 
+}
